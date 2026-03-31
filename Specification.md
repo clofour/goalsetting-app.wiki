@@ -15,45 +15,44 @@
         * Why?
       * Unknown
 * Goals
-  * Definition
-    * Name
-      * Approach, not avoidance
-    * Description
+  * (all)
+    * Name (annotation: approach, not avoidance)
     * Type
       * Superordinate
       * Intermediate
       * Subordinate
-    * Parent
-  * SMART
-    * Specific
-    * Measurable
-    * Attainable
-    * Realistic
-    * Time-bound
-  * Implementation intentions/systems
-    * Structure
-    * Events
-    * Advice
-      * Add triggers; default decision should be goal
-      * Remove temptations; non-goal decisions should be harder
-      * Use other habits for scheduling
-      * Opt in ahead of time to make opting out more difficult
-  * Reflection
-    * Why?
-    * Importance (one goal at a time to eliminate goal competition)
+    * Parent? (only if intermediate or subordinate)
+    * Progress (sharing?)
+      * Score
+      * Streak
+      * History
+  * Superordinate
+    * Why? (annotation: identify a link to your identity and your values)
+    * Importance (annotation: one goal at a time to eliminate goal competition)
       * High
       * None
-    * Difficulty (“what kind of pain do I want?”)
+  * Intermediate
+    * Why? (annotation: use research to describe how this aids your superordinate goal)
     * Strengths and weaknesses
-    * Obstacles
-      * Predict
-      * Plan
-    * Motivation
-      * Carrot or stick
-      * Slack with a cost
+    * Difficulty (“what kind of pain do I want?”)
+    * Structure
+      * Summary of subordinate goals
     * Plan B
     * Kill conditions
-  * Progress (sharing?)
-    * Score
-    * Streak
-    * History
+  * Subordinate
+    * Events (annotation: use other habits for scheduling)
+    * Self-management
+      * Motivation
+        * Carrot or stick
+        * Description
+        * Slack with a cost
+      * Triggers (annotation: add triggers; default decision should be goal)
+      * Temptations (annotation remove temptations; non-goal decisions should be harder)
+      * Schedules (annotation: opt in ahead of time to make opting out more difficult)
+      * Obstacles (annotation: predict obstacles and plan for them)
+    * Kill conditions
+
+
+
+    
+
