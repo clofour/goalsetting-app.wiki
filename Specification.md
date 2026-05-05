@@ -34,13 +34,13 @@
   * Intermediate
     * Why? (annotation: use research to describe how this aids your superordinate goal)
     * Strengths and weaknesses
-    * Difficulty (“what kind of pain do I want?”)
     * Structure
       * Summary of subordinate goals
     * Plan B
     * Kill conditions
   * Subordinate
     * Events (annotation: use other habits for scheduling)
+    * Difficulty (“what kind of pain do I want?”)
     * Self-management
       * Motivation
         * Carrot or stick
