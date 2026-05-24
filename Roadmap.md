@@ -1,10 +1,12 @@
 * Goals
-  * Restructuring
+  * UI
   * Editing
 * Events
-  *  States
+  * States
+  * UI
 * Reflections
   * Form
   * Prompt
+  * UI
 * Theme
 * Landing Page
