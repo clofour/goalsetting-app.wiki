@@ -1,12 +1,14 @@
-* Goals
-  * UI
-  * Editing
-* Events
-  * States
-  * UI
-* Reflections
-  * Form
-  * Prompt
-  * UI
-* Theme
-* Landing Page
+* Infrastructure (25/05)
+* Goals (27/05)
+  * UI (26/05)
+  * Editing (27/05)
+* Events (29/05)
+  * States (28/05)
+  * UI (29/05)
+* Reflections (01/06)
+  * Form (30/05)
+  * Prompt (31/05)
+  * UI (01/06)
+* Theme (02/06)
+* Landing Page (04/06)
+* Finishing Touches (06/06)
