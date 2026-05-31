@@ -9,6 +9,12 @@
   * Form (30/05)
   * Prompt (31/05)
   * UI (01/06)
-* Theme (02/06)
-* Landing Page (04/06)
-* Finishing Touches (06/06)
+* Goals
+  * Editing (02/06)
+* User Feedback
+  * Loading (03/06)
+  * Error (04/06)
+  * Empty (05/06)
+* Theme (06/06)
+* Landing Page (08/06)
+* Finishing Touches (09/06)
